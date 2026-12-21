@@ -17,11 +17,9 @@ function x0 end
 function nvar end
 """
 `ncon(c)`: number of constraints in block `c`. For linear, quadratic, and nonlinear blocks
-this is also the number of rows; for a block of cone constraints it is the number of cones.
+this is also the number of rows.
 """
 function ncon end
-"`cone_dims(c)`: sizes of the cones in a cone constraint block, one entry per cone."
-function cone_dims end
 "`nnzj(c)`: number of nonzeros in the Jacobian of constraint block `c`."
 function nnzj end
 "`nnzh(b)`: number of nonzeros in the lower triangle of the Hessian of block `b`."
@@ -42,11 +40,7 @@ function upper end
 function obj end
 "`grad!(o, x, g)`: gradient of objective term `o`, written to `g`."
 function grad! end
-"""
-`cons!(c, x, cx)`: values of linear, quadratic, or nonlinear constraint block `c`, written to `cx`.
-`cons!(c, i, x, F)`: value of the `i`-th cone in cone constraint block `c`, written to `F`
-(a matrix for matrix cones); vectorization is left to the solver.
-"""
+"`cons!(c, x, cx)`: values of linear, quadratic, or nonlinear constraint block `c`, written to `cx`."
 function cons! end
 "`jac_structure!(c, rows, cols)`: sparsity of the Jacobian of constraint block `c`."
 function jac_structure! end
