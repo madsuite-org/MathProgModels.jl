@@ -70,6 +70,6 @@ MathProgModels.obj(o::C, x) = o.c' * x
 @testset "API" begin
     m = ToyLP((XV(Box([0.0, 0.0], [1.0, 1.0])),), (Row(Box([0.0], [1.0])),), (C([1.0, 2.0]),))
     @test m isa AbstractLP{Float64,Vector{Float64}}
-    @test nvar(m) == 2 && ncon(m) == 1
+    @test nvar(m) == 2 && ncon(only(constraints(m))) == 1
     @test obj(m, [1.0, 1.0]) == 3.0
 end

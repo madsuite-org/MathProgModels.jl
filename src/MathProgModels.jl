@@ -183,7 +183,7 @@ export AbstractMathProgModel, AbstractVariable, AbstractBounds,
     AbstractLeastSquaresObjective,
     AbstractLP, AbstractQP, AbstractQCQP, AbstractConicProgram, AbstractNLP, AbstractNLS,
     AbstractLPCC, AbstractMPCC, AbstractMCP, AbstractMILP, AbstractMIQP, AbstractMICP, AbstractMINLP,
-    variables, constraints, objectives, x0, nvar, ncon, nnzj, nnzh, bounds, lower, upper,
+    variables, constraints, objectives, x0, nvar, ncon, cone_dims, nnzj, nnzh, bounds, lower, upper,
     obj, grad!, cons!, jac_structure!, jac_coord!, hess_structure!, hess_coord!
 
 end
